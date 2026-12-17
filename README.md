@@ -23,24 +23,9 @@ Software Engineer and Solutions Architect with **15+ years of experience** build
 
 ---
 
-## Verified Zero-to-One SEO & AEO Results (Owned Properties)
+## Production Scale & Growth Systems
 
-In addition to **6.72M+ total verified GSC impressions** and **49,100+ scaled production pages** across the platform, below are live metrics queried directly from the **Google Search Console Search Analytics API** (`dataState=final`, 90-day window: **Sep 16 to Dec 14, 2026**) and a **6-engine AI Citation Audit** (**Dec 14, 2026**) for owned digital properties:
-
-| Owned Property | Domain Focus | Google Indexed Pages | 90d Organic Impressions | 90d Organic Clicks | Avg Position |
-| --- | --- | ---: | ---: | ---: | ---: |
-| [**bizaigpt.com**](https://bizaigpt.com) | AI & AEO / GEO Platform | **5,674** (7,862 published) | **256,694** | **317** | 18.6 |
-| [**guiadopneu.com**](https://guiadopneu.com) | Zero-to-one Programmatic Comparison Hub | **1,579** (2,145 published) | **171,488** | **1,023** | **7.9** |
-| [**blog.pastoragenda.com**](https://blog.pastoragenda.com) | Zero-to-one SaaS Editorial Engine | **550** (815 published) | **25,286** | **103** | 16.1 |
-| [**reformario.com**](https://reformario.com) | Zero-to-one Local Programmatic Directory | **525** (2,227 published) | **3,987** | **67** | 12.5 |
-
-### AI Answer Engine Visibility (`bizaigpt.com`, Dec 14, 2026 Audit)
-Audited across **15 commercial & AEO buyer prompts** spanning **ChatGPT Search, Perplexity, Gemini, Claude Search, Grok, and Google AI Mode**:
-- **19.1%** brand mention rate across AI answers
-- **14.8%** direct URL citation rate (**53 unique owned URLs cited**)
-- **8.7%** consolidated Top-2 recommendation share (**8 #1 AI answer rankings**)
-
-### Growth & AEO Systems Built in Production
+- **6.72M+ verified GSC impressions** | **49,100+ production pages scaled** | **15+ years in software & search systems**
 - **Programmatic SEO & Anti-Cannibalization**: Multi-tenant topic-cluster planners, Jaccard/stem + embedding cannibalization detectors, and automated query-gap enrichment fed by live GSC data.
 - **Executable AEO (Brand-to-MCP + GEO)**: Dynamic Schema.org/JSON-LD entity graphs, `/llms.txt` manifests, and Streamable HTTP Brand MCP servers so AI agents can query verified product facts directly.
 - **Indexing & Link Authority Automation**: Multi-project Google Indexing API quota pooling, IndexNow batch submission, semantic internal linking, and external reference/directory distribution pipelines.
