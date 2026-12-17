@@ -1,12 +1,14 @@
 # Lucas Correia
 
-**Senior Technical SEO & GEO Architect | Growth Engineer (AEO/SEO & Agentic Tools) | Founder, BizAI Intelligence**
+**Senior Technical SEO & GEO Architect | Founder, BizAI Intelligence | AEO, Programmatic SEO & AI Search Systems**
 
-Software Engineer and Solutions Architect with **12+ years of experience** building distributed systems, now serving as Founder and Principal Solutions Architect at [**BizAI Intelligence Solutions**](https://bizaigpt.com) (`BIZAI INTELLIGENCE SOLUTIONS LLC`, Austin, TX). I build autonomous programmatic SEO pipelines, Answer Engine Optimization (AEO / GEO) infrastructure, and MCP-powered agentic tools in **TypeScript**, **Python**, and **Next.js**.
+*Engineering Organic & AI Search Visibility: Programmatic SEO, Schema.org Knowledge Graphs, `llms.txt`, MCP, and Search Telemetry Systems*
 
-- Remote-ready from Brazil (`UTC-3`), **6+ hours daily overlap with US Eastern Time**
-- Shipping production LLM agents, search/indexing automation, and zero-to-one organic acquisition engines independently
-- **Canonical Entity & Profiles (`sameAs`):** [LinkedIn](https://www.linkedin.com/in/lucas-correia-84b66019/) | [Website (`bizaigpt.com`)](https://bizaigpt.com) | [Founder Bio](https://bizaigpt.com/blog/founder) | [X (`@lucascorrei4`)](https://x.com/lucascorrei4) | [Instagram (`@lucascorrei4`)](https://www.instagram.com/lucascorrei4)
+Software Engineer and Solutions Architect with **15+ years of experience** building software and search systems, now Founder and Principal Solutions Architect at [**BizAI Intelligence Solutions**](https://bizaigpt.com) (`BIZAI INTELLIGENCE SOLUTIONS LLC`, Austin, TX). I design and ship programmatic SEO infrastructure, Answer Engine Optimization (AEO / GEO) pipelines, and MCP-powered agentic tools in **TypeScript**, **Python**, and **Next.js**.
+
+- Based in **Goiania, Goias, Brazil (`UTC-3`)**, **6+ hours daily overlap with US Eastern Time** (Remote-ready for US teams)
+- Production scale across platforms and clients: **6.72M+ verified GSC impressions** | **49,100+ production pages scaled** | **15+ years in software & search systems**
+- **Canonical Entity & Profiles (`sameAs`):** [LinkedIn (`in/lucascorreia-seo`)](https://www.linkedin.com/in/lucascorreia-seo/) | [Website (`bizaigpt.com`)](https://bizaigpt.com) | [Founder Bio](https://bizaigpt.com/blog/founder) | [X (`@lucascorrei4`)](https://x.com/lucascorrei4) | [Instagram (`@lucascorrei4`)](https://www.instagram.com/lucascorrei4)
 
 ---
 
@@ -23,7 +25,7 @@ Software Engineer and Solutions Architect with **12+ years of experience** build
 
 ## Verified Zero-to-One SEO & AEO Results (Owned Properties)
 
-Below are production metrics queried directly from the **Google Search Console Search Analytics API** (`dataState=final`, 90-day window: **Sep 16 to Dec 14, 2026**) and a **6-engine AI Citation Audit** (**Dec 14, 2026**) across owned digital properties:
+In addition to **6.72M+ total verified GSC impressions** and **49,100+ scaled production pages** across the platform, below are live metrics queried directly from the **Google Search Console Search Analytics API** (`dataState=final`, 90-day window: **Sep 16 to Dec 14, 2026**) and a **6-engine AI Citation Audit** (**Dec 14, 2026**) for owned digital properties:
 
 | Owned Property | Domain Focus | Google Indexed Pages | 90d Organic Impressions | 90d Organic Clicks | Avg Position |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -47,7 +49,7 @@ Audited across **15 commercial & AEO buyer prompts** spanning **ChatGPT Search, 
 
 ## Core Expertise & Stack
 
-- **Domain Expertise (`knowsAbout`):** Programmatic SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Technical SEO, Schema.org Structured Data, Model Context Protocol (MCP), Solutions Architecture, B2B SaaS
+- **Domain Expertise (`knowsAbout`):** Programmatic SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Technical SEO, Schema.org Knowledge Graphs, `llms.txt`, Search Telemetry Systems, Model Context Protocol (MCP), Solutions Architecture, B2B SaaS
 - **Languages:** TypeScript, Python, SQL, Bash / PowerShell
 - **AI & Agents:** Model Context Protocol (MCP), OpenAI / Anthropic / Gemini / OpenRouter APIs, Playwright, `faster-whisper`, Claude Code, Cursor
 - **SEO, AEO & Growth:** Google Search Console API, GA4 Data API, GTM, IndexNow, Schema.org / JSON-LD, `llms.txt`, Meta CAPI, Microsoft Ads API, Google Ads API
